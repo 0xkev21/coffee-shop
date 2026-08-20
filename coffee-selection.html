@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bean Boutique - Coffee Selection</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon.png">
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+    crossorigin="anonymous"></script>
+
+  <!-- Lax Plugin for Scroll Animation -->
+  <script src="https://cdn.jsdelivr.net/npm/lax.js"></script>
+
+  <!-- Lenis Smooth Scrolling -->
+  <link rel="stylesheet" href="https://unpkg.com/lenis@1.1.18/dist/lenis.css">
+  <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
+
+  <!-- jquery -->
+  <script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.min.js"
+    integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+  <script src="https://code.jquery.com/ui/1.14.0/jquery-ui.min.js"
+    integrity="sha256-Fb0zP4jE3JHqu+IBB9YktLcSjI1Zc6J2b6gTjB0LpoM=" crossorigin="anonymous"></script>
+
+  <!-- Fly to cart plugin -->
+  <script src="Fly-To-Cart-Effect-jQuery-Flyto/assets/js/flyto.js"></script>
+</head>
+
+<body>
+
+  <header>
+    <div class="top-left">
+      <div class="logo">
+        <a href="index.html" class="logo" aria-label="Bean Boutique Logo">
+          <img src="../images/bb-logo.png" alt="Bean Boutique Logo">
+        </a>
+      </div>
+    </div>
+    <div class="top-right">
+      <nav>
+        <div id="links" class="links">
+          <a class="nav-btn" href="index.html">Home</a>
+          <a class="nav-btn" href="#">Coffee Selection</a>
+          <a class="nav-btn" href="equipment.html">Equipment</a>
+          <a class="nav-btn" href="events.html">Events and Workshops</a>
+          <a class="nav-btn" href="special.html">Special Offers</a>
+          <button id="back" class="nav-btn" type="button" title="Back"><i class="bi bi-escape"></i></button>
+        </div>
+        <div class="nav-btns">
+          <label for="search">Search</label>
+          <input type="search" name="search" id="search" placeholder="Search Products" title="Search Products" autocomplete="off">
+          <button type="button" class="nav-btn search"><i class="bi bi-search" title="Search"></i></button>
+          <a class="nav-btn cart" href="cart.html" title="Cart"><i class="bi bi-cart2"></i><span
+              id="cartCount"></span></a>
+          <button title="Menu" type="button" id="menu" class="menu nav-btn"><i
+              class="bi bi-three-dots-vertical"></i></button>
+          <ul id="searchList">
+            <!-- Search List shows here -->
+          </ul>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main">
+    <h2>Unique Blends and Single-Origin Coffees</h2>
+    <section class="blends">
+      <div class="blend">
+        <div class="blend-text">
+          <h3>Ethiopian Yirgacheffe</h3>
+          <p>Floral notes with hints of citrus and honey. Perfect for pour-over methods.</p>
+          <div class="price-container">
+            <p>500 grams</p>
+            <p>Price: $<span class="price-per-item">25</span></p>
+          </div>
+          <button type="button" class="secondary-button btnDetails" data-id="ethiopian-yirgacheffe">Details</button>
+          <button type="button" class="primary-button btnAdd">Add to Cart</button>
+        </div>
+        <img src="images/coffees/ethiopian-yirgacheffe.webp" alt="Ethiopian Yirgacheffe">
+      </div>
+      <div class="blend" id="colombian-supremo">
+        <div class="blend-text">
+          <h3>Colombian Supremo</h3>
+          <p>Full-bodied with a nutty flavor and chocolate undertones. Ideal for drip coffee.</p>
+          <div class="price-container">
+            <p>500 grams</p>
+            <p>Price: $<span class="price-per-item">28</span></p>
+          </div>
+          <button type="button" class="secondary-button btnDetails" data-id="colombian-supremo">Details</button>
+          <button type="button" class="primary-button btnAdd">Add to Cart</button>
+        </div>
+        <img src="images/coffees/colombian-supremo.webp" alt="Colombian Supremo">
+      </div>
+      <div class="blend" id="bb-house-blend">
+        <div class="blend-text">
+          <h3>Bean Boutique's House Blend</h3>
+          <p>A medium roast with a balanced flavor profile of caramel and fruit, perfect for espresso machines.</p>
+          <div class="price-container">
+            <p>500 grams</p>
+            <p>Price: $<span class="price-per-item">30</span> <span>35</span></p>
+          </div>
+          <button type="button" class="secondary-button btnDetails" data-id="bb-house-blend">Details</button>
+          <button type="button" class="primary-button btnAdd">Add to Cart</button>
+        </div>
+        <img src="images/coffees/bb-house-blend.webp" alt="Bean Boutique's House Blend">
+      </div>
+      <div class="blend" id="guatemalan-antigua">
+        <div class="blend-text">
+          <h3>Guatemalan Antigua</h3>
+          <p>Velvety texture with notes of cocoa and a bright, clean finish. Excellent for French press.</p>
+          <div class="price-container">
+            <p>500 grams</p>
+            <p>Price: $<span class="price-per-item">20</span></p>
+          </div>
+          <button type="button" class="secondary-button btnDetails" data-id="guatemalan-antigua">Details</button>
+          <button type="button" class="primary-button btnAdd">Add to Cart</button>
+        </div>
+        <img src="images/coffees/guatemalan-antigua.webp" alt="Guatemalan Antigua">
+      </div>
+      <div class="blend" id="sumatra-mandheling">
+        <div class="blend-text">
+          <h3>Sumatra Mandheling</h3>
+          <p>Earthy and full-bodied with herbal notes and low acidity. Best for espresso and cold brew.</p>
+          <div class="price-container">
+            <p>500 grams</p>
+            <p>Price: $<span class="price-per-item">25</span></p>
+          </div>
+          <button type="button" class="secondary-button btnDetails" data-id="sumatra-mandheling">Details</button>
+          <button type="button" class="primary-button btnAdd">Add to Cart</button>
+        </div>
+        <img src="images/coffees/sumatra-mandheling.webp" alt="Sumatra Mandheling">
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="site-map">
+      <div class="sm-logo">
+        Bean Boutique
+      </div>
+      <div class="sm-links">
+        <h4>Quick Links</h4>
+        <a href="">Home</a>
+        <a href="">Coffee Selection</a>
+        <a href="">Brewing Equipment</a>
+        <a href="">Events and Workshops</a>
+        <a href="">Special Offers</a>
+        <a href="">Contact Us</a>
+      </div>
+      <div class="contact">
+        <h4>Contact Us</h4>
+        <div class="email">Email: <a href="mailto:support@beanboutique.com">support@beanboutique.com</a></div>
+        <div class="phone">Phone: <a href="tel:+1(555)123-4567">+1 (555) 123-4567</a></div>
+        <div class="address">Address: <address>123 Coffee Lane, Brewtown, USA</address>
+        </div>
+      </div>
+      <div class="social">
+        <h4>Follow Us</h4>
+        <div><em class="bem bi-facebook"></em>Facebook: <a href="https://www.facebook.com">BeanBoutiqueFB</a></div>
+        <div><em class="bi bi-instagram"></em>Instagram: <a href="https://www.instagram.com">@BeanBoutique</a></div>
+        <div><em class="bi bi-twitter-x"></em>X: <a href="https://x.com">@BeanBoutique</a></div>
+      </div>
+      <div class="additional">
+        <h4>Additional Information</h4>
+        <div>FAQs</div>
+        <div>Privacy Policy</div>
+        <div>Terms & Conditions</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Details Pop Up -->
+  <div class="popup-wrapper" id="blurWrapper" title="Coffee Details Pop up">
+    <div class="details" id="popup">
+      <img id="detailsImg" src="./images/coffees/bb-house-blend.webp" alt="Coffee Blend">
+      <div class="details-text" id="detailsText">
+        <!-- Coffee Details will go here -->
+      </div>
+      <button title="Close" class="popup-close primary-button" type="button" id="popClose"><i
+          class="bi bi-x"></i></button>
+    </div>
+  </div>
+
+  <script src="details.js"></script>
+  <script src="script.js"></script>
+  <script src="details.js"></script>
+  <script src="cartAni.js"></script>
+</body>
+
+</html>

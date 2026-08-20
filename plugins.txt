@@ -1,0 +1,14 @@
+Add to Cart animation
+https://www.jqueryscript.net/animation/Fly-To-Cart-Effect-jQuery-Flyto.html
+
+Lax Scroll Animations
+https://github.com/alexfoxy/lax.js
+
+Lenis Smooth Scrolling 
+https://github.com/darkroomengineering/lenis
+
+Leaflet Map Widget Plugin
+https://leafletjs.com/
+
+Easy Captcha Plugin with google Captcha
+https://www.jqueryscript.net/other/easy-google-recaptcha.html

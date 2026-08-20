@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bean Boutique - Events</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon.png">
+
+  <!-- Google Captcha Key -->
+  <meta name="ReCAPTCHA_API_KEY_CLIENT" content="6Ld1kbUqAAAAAMjeboPDEBJ9lWTm_w7uNj7p_2M5">
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+    crossorigin="anonymous"></script>
+
+  <!-- Lax Plugin for Scroll Animation -->
+  <script src="https://cdn.jsdelivr.net/npm/lax.js"></script>
+
+  <!-- Lenis Smooth Scrolling -->
+  <link rel="stylesheet" href="https://unpkg.com/lenis@1.1.18/dist/lenis.css">
+  <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
+
+  <!-- jquery -->
+  <script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.min.js"
+    integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+
+  <!-- Easy Captcha plugin -->
+  <script src="easy-google-recaptcha/dist/easycaptcha.min.js" defer></script>
+</head>
+
+<body>
+
+  <header>
+    <div class="top-left">
+      <div class="logo">
+        <a href="../index.html" class="logo" aria-label="Bean Boutique Logo">
+          <img src="../images/bb-logo.png" alt="Bean Boutique Logo">
+        </a>
+      </div>
+    </div>
+    <div class="top-right">
+      <nav>
+        <div id="links" class="links">
+          <a class="nav-btn" href="index.html">Home</a>
+          <a class="nav-btn" href="coffee-selection.html">Coffee Selection</a>
+          <a class="nav-btn" href="equipment.html">Equipment</a>
+          <a class="nav-btn" href="#">Events and Workshops</a>
+          <a class="nav-btn" href="special.html">Special Offers</a>
+          <button id="back" class="nav-btn" type="button" title="Back"><i class="bi bi-escape"></i></button>
+        </div>
+        <div class="nav-btns">
+          <label for="search">Search</label>
+          <input type="search" name="search" id="search" placeholder="Search Products" title="Search Products" autocomplete="off">
+          <button type="button" class="nav-btn search"><i class="bi bi-search" title="Search"></i></button>
+          <a class="nav-btn cart" href="cart.html" title="Cart"><i class="bi bi-cart2"></i><span
+              id="cartCount"></span></a>
+          <button title="Menu" type="button" id="menu" class="menu nav-btn"><i
+              class="bi bi-three-dots-vertical"></i></button>
+          <ul id="searchList">
+            <!-- Search List shows here -->
+          </ul>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main">
+    <h2>Events and Workshops</h2>
+    <section class="events">
+      <div class="events-container">
+        <div class="event">
+          <div class="event-photo">
+            <img src="images/event-workshops/coffee-tasting-session.webp"
+              alt="People Enjoying coffee at Coffee Tasting Event">
+          </div>
+          <div class="event-details">
+            <h3>Coffee Tasting Sessions</h3>
+            <p>Explore a variety of coffee profiles. Next session: March 15th.</p>
+            <button type="button" class="btnEventDetails" data-id="coffee-tasting-session">Explore Now</button>
+          </div>
+        </div>
+        <div class="event">
+          <div class="event-photo">
+            <img src="images/event-workshops/coffee-brewing-training.webp"
+              alt="People Enjoying coffee at Coffee Tasting Event">
+          </div>
+          <div class="event-details">
+            <h3>Brewing Classes</h3>
+            <p>Learn brewing techniques for French press, espresso, and more. Next class: April 10th.</p>
+            <button type="button" class="btnEventDetails" data-id="coffee-brewing-training">Explore Now</button>
+          </div>
+        </div>
+        <div class="event">
+          <div class="event-photo">
+            <img src="images/event-workshops/roaster.webp" alt="People Enjoying coffee at Coffee Tasting Event">
+          </div>
+          <div class="event-details">
+            <h3>Meet-the-Roaster</h3>
+            <p>An interactive session with our in-house coffee roaster. Next event: May 20th.</p>
+            <button type="button" class="btnEventDetails" data-id="roaster">Explore Now</button>
+          </div>
+        </div>
+        <div class="event">
+          <div class="event-photo">
+            <img src="images/event-workshops/latte-art.webp" alt="People Enjoying coffee at Coffee Tasting Event">
+          </div>
+          <div class="event-details">
+            <h3>Latte Art Workshop</h3>
+            <p>Master the art of creating stunning latte designs. Next workshop: June 5th.</p>
+            <button type="button" class="btnEventDetails" data-id="latte-art">Explore Now</button>
+          </div>
+        </div>
+        <div class="event">
+          <div class="event-photo">
+            <img src="images/event-workshops/cold-coffee.webp" alt="People Enjoying coffee at Coffee Tasting Event">
+          </div>
+          <div class="event-details">
+            <h3>Cold Brew 101</h3>
+            <p>Learn the secrets of making smooth and refreshing cold brew coffee. Next class: June 20th.</p>
+            <button type="button" class="btnEventDetails" data-id="cold-coffee">Explore Now</button>
+          </div>
+        </div>
+        <div class="event">
+          <div class="event-photo">
+            <img src="images/event-workshops/coffee-parings.webp" alt="People Enjoying coffee at Coffee Tasting Event">
+          </div>
+          <div class="event-details">
+            <h3>Coffee and Dessert Pairing Night</h3>
+            <p>Experience perfect pairings of coffee and sweet treats. Next event: July 10th.</p>
+            <button type="button" class="btnEventDetails" data-id="coffee-parings">Explore Now</button>
+          </div>
+        </div>
+        <div class="event">
+          <div class="event-photo">
+            <img src="images/event-workshops/barista.webp" alt="People Enjoying coffee at Coffee Tasting Event">
+          </div>
+          <div class="event-details">
+            <h3>Barista Skills Training</h3>
+            <p>Enhance your barista skills with professional guidance. Next training: July 25th.</p>
+            <button type="button" class="btnEventDetails" data-id="barista">Explore Now</button>
+          </div>
+        </div>
+        <div class="event">
+          <div class="event-photo">
+            <img src="images/event-workshops/guest-roaster.webp" alt="People Enjoying coffee at Coffee Tasting Event">
+          </div>
+          <div class="event-details">
+            <h3>Special Guest Roaster Event</h3>
+            <p>Meet a renowned guest roaster and taste their signature coffee. Next event: August 15th.</p>
+            <button type="button" class="btnEventDetails" data-id="guest-roaster">Explore Now</button>
+          </div>
+        </div>
+        <div class="event">
+          <div class="event-photo">
+            <img src="images/event-workshops/eco-friendly.webp" alt="People Enjoying coffee at Coffee Tasting Event">
+          </div>
+          <div class="event-details">
+            <h3>Sustainable Coffee Practices Seminar</h3>
+            <p>Learn about ethical sourcing and brewing eco-friendly coffee. Next session: August 30th.</p>
+            <button type="button" class="btnEventDetails" data-id="eco-friendly">Explore Now</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="site-map">
+      <div class="sm-logo">
+        Bean Boutique
+      </div>
+      <div class="sm-links">
+        <h4>Quick Links</h4>
+        <a href="">Home</a>
+        <a href="">Coffee Selection</a>
+        <a href="">Brewing Equipment</a>
+        <a href="">Events and Workshops</a>
+        <a href="">Special Offers</a>
+        <a href="">Contact Us</a>
+      </div>
+      <div class="contact">
+        <h4>Contact Us</h4>
+        <div class="email">Email: <a href="mailto:support@beanboutique.com">support@beanboutique.com</a></div>
+        <div class="phone">Phone: <a href="tel:+1(555)123-4567">+1 (555) 123-4567</a></div>
+        <div class="address">Address: <address>123 Coffee Lane, Brewtown, USA</address>
+        </div>
+      </div>
+      <div class="social">
+        <h4>Follow Us</h4>
+        <div><em class="bem bi-facebook"></em>Facebook: <a href="https://www.facebook.com">BeanBoutiqueFB</a></div>
+        <div><em class="bi bi-instagram"></em>Instagram: <a href="https://www.instagram.com">@BeanBoutique</a></div>
+        <div><em class="bi bi-twitter-x"></em>X: <a href="https://x.com">@BeanBoutique</a></div>
+      </div>
+      <div class="additional">
+        <h4>Additional Information</h4>
+        <div>FAQs</div>
+        <div>Privacy Policy</div>
+        <div>Terms & Conditions</div>
+      </div>
+    </div>
+  </footer>
+  <!-- Details Pop Up -->
+  <div class="popup-wrapper" id="blurWrapperEvent" title="Event Details Pop up">
+    <div class="details event-popup" id="popup">
+      <img id="detailsImg" src="images/event-workshops/coffee-tasting-session.webp" alt="">
+      <div class="details-text" id="eventDetailsText">
+        <h3 id="eventTitle">Coffee Tasting Sessions</h3>
+        <p id="eventDes">Explore a variety of coffee profiles with guided tastings.</p>
+        <ul id="locDateTime">
+          <li>Location: Bean Boutique Cafe, Brewtown</li>
+          <li>Date: March 15th, 2025</li>
+          <li>Time: 4:00 PM - 6:00 PM</li>
+        </ul>
+        <form action="#">
+          <label for="email">Email: <input type="email" name="email" id="email" placeholder="example@mail.com"
+              required></label>
+          <label for="attendance">Number of Attendance: <input type="number" name="attendance" id="attendance"
+              required></label>
+          <div class="captchaTarget" data-auto-easycaptcha data-okbtn-selector="#register"></div>
+          <button type="submit" class="primary-button">Register</button>
+        </form>
+      </div>
+      <button title="Close" class="popup-close primary-button" type="button" id="popCloseEvent"><i
+          class="bi bi-x"></i></button>
+    </div>
+  </div>
+
+  <script src="details.js"></script>
+  <script src="script.js"></script>
+  <script src="eventDetails.js"></script>
+</body>
+
+</html>

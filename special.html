@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="ReCAPTCHA_API_KEY_CLIENT" content="6Ld6k7YqAAAAAJW_IKJBOJZ9y7Bo6F0A4XrAwNgY">
+  <title>Bean Boutique - Special Offers</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon.png">
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+    crossorigin="anonymous"></script>
+
+  <!-- Lax Plugin for Scroll Animation -->
+  <script src="https://cdn.jsdelivr.net/npm/lax.js"></script>
+
+  <!-- Lenis Smooth Scrolling -->
+  <link rel="stylesheet" href="https://unpkg.com/lenis@1.1.18/dist/lenis.css">
+  <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
+</head>
+
+<body>
+
+  <header>
+    <div class="top-left">
+      <div class="logo">
+        <a href="../index.html" class="logo" aria-label="Bean Boutique Logo">
+          <img src="../images/bb-logo.png" alt="Bean Boutique Logo">
+        </a>
+      </div>
+    </div>
+    <div class="top-right">
+      <nav>
+        <div id="links" class="links">
+          <a class="nav-btn" href="index.html">Home</a>
+          <a class="nav-btn" href="coffee-selection.html">Coffee Selection</a>
+          <a class="nav-btn" href="equipment.html">Equipment</a>
+          <a class="nav-btn" href="events.html">Events and Workshops</a>
+          <a class="nav-btn" href="#">Special Offers</a>
+          <button id="back" class="nav-btn" type="button" title="Back"><i class="bi bi-escape"></i></button>
+        </div>
+        <div class="nav-btns">
+          <label for="search">Search</label>
+          <input type="search" name="search" id="search" placeholder="Search Products" title="Search Products" autocomplete="off">
+          <button type="button" class="nav-btn search"><i class="bi bi-search" title="Search"></i></button>
+          <a class="nav-btn cart" href="cart.html" title="Cart"><i class="bi bi-cart2"></i><span
+              id="cartCount"></span></a>
+          <button type="button" title="Menu" id="menu" class="menu nav-btn"><i
+              class="bi bi-three-dots-vertical"></i></button type="button" title="Menu">
+          <ul id="searchList">
+            <!-- Search List shows here -->
+          </ul>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main special-main">
+    <h3>Current Special Offers You can take advantage of</h3>
+    <div class="offers-container">
+      <div class="offer">
+        <div class="offer-image">
+          <img src="images/coffees/bb-house-blend.webp" alt="BeanBoutique's House Blend">
+        </div>
+        <div class="offer-text">
+          <h3>Bean Boutique's House Blend</h3>
+          <p>A medium roast with a balanced flavor profile of caramel and fruit, perfect for espresso machines.</p>
+          <div class="price-container">
+            <p>500 grams</p>
+            <p>Price: $<span class="price-per-item">30</span> <span>$35</span></p>
+            <a class="secondary-button btnDetails" href="coffee-selection.html#bb-house-blend">View
+              More</a>
+          </div>
+        </div>
+      </div>
+      <div class="offer">
+        <div class="offer-image">
+          <img src="images/equipment/milk-frother.webp" alt="Milk Frother">
+        </div>
+        <div class="offer-text">
+          <h3>Milk Frother</h3>
+          <p>Handheld and electric frothers for creating silky froth for cappuccinos and lattes. Includes tips for
+            achieving perfect milk texture.</p>
+          <p>Price: $<span class="price-per-item">169</span> <span class="o-price">$200</span></p>
+          <a class="secondary-button btnDetails" href="equipment.html#milk-frother">View More</a>
+        </div>
+      </div>
+      <div class="offer">
+        <div class="offer-image">
+          <img src="images/equipment/grinder.webp" alt="Coffee Grinder">
+        </div>
+        <div class="offer-text">
+          <h3>Coffee Grinder</h3>
+          <p>High-quality burr grinders for consistent grind sizes, essential for various brewing methods. Adjustable
+            settings for espresso, French press, and drip coffee.</p>
+          <p>Price: $<span class="price-per-item">459</span> <span class="o-price">$500</span></p>
+          <a class="secondary-button btnDetails" href="equipment.html#grinder">View More</a>
+        </div>
+      </div>
+      <div class="offer">
+        <div class="offer-text">
+          <h4>10% OFF</h4>
+          <p>for your first ever purchase of any equipment</p>
+          <a class="secondary-button btnDetails" href="equipment.html">Go Shopping</a>
+        </div>
+      </div>
+    </div>
+    <h3>Experience the joy of regular coffee deliveries with our tailored subscription plans</h3>
+    <div class="subscription-container">
+      <div class="subscription-level">
+        <h4>Bronze Plan</h4>
+        <p class="sub-price">$20 per month</p>
+        <p>Ideal for casual coffee drinkers</p>
+        <ul>
+          <li>One bag of coffee (250g) delivered monthly</li>
+          <li>Access to our monthly newsletter featuring brewing tips and exclusive recipes</li>
+        </ul>
+        <button type="button" class="primary-button">Subscribe</button>
+      </div>
+      <div class="subscription-level">
+        <h4>Silver Plan</h4>
+        <p class="sub-price">$35 per month</p>
+        <p>Ideal for casual coffee drinkers</p>
+        <ul>
+          <li>Two bags of coffee (500g total) delivered bi-weekly</li>
+          <li>Include a mix of blends and single-origin coffees</li>
+          <li>Access to our monthly newsletter featuring brewing tips and exclusive recipes</li>
+          <li>5% discount on brewing equipment</li>
+          <li>access to special promotions</li>
+        </ul>
+        <button type="button" class="primary-button">Subscribe</button>
+      </div>
+      <div class="subscription-level">
+        <h4>Gold Plan</h4>
+        <p class="sub-price">$50 per month</p>
+        <p>Designed for connoisseurs and larger households</p>
+        <ul>
+          <li>Three bags of coffee (750g total) delivered weekly</li>
+          <li>Include exclusive limited-edition beans</li>
+          <li>Access to our monthly newsletter featuring brewing tips and exclusive recipes</li>
+          <li>10% discount on all purchases</li>
+          <li>Priority access to events</li>
+          <li>Free admission to one workshop</li>
+        </ul>
+        <button type="button" class="primary-button">Subscribe</button>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="site-map">
+      <div class="sm-logo">
+        Bean Boutique
+      </div>
+      <div class="sm-links">
+        <h4>Quick Links</h4>
+        <a href="">Home</a>
+        <a href="">Coffee Selection</a>
+        <a href="">Brewing Equipment</a>
+        <a href="">Events and Workshops</a>
+        <a href="">Special Offers</a>
+        <a href="">Contact Us</a>
+      </div>
+      <div class="contact">
+        <h4>Contact Us</h4>
+        <div class="email">Email: <a href="mailto:support@beanboutique.com">support@beanboutique.com</a></div>
+        <div class="phone">Phone: <a href="tel:+1(555)123-4567">+1 (555) 123-4567</a></div>
+        <div class="address">Address: <address>123 Coffee Lane, Brewtown, USA</address>
+        </div>
+      </div>
+      <div class="social">
+        <h4>Follow Us</h4>
+        <div><em class="bem bi-facebook"></em>Facebook: <a href="https://www.facebook.com">BeanBoutiqueFB</a></div>
+        <div><em class="bi bi-instagram"></em>Instagram: <a href="https://www.instagram.com">@BeanBoutique</a></div>
+        <div><em class="bi bi-twitter-x"></em>X: <a href="https://x.com">@BeanBoutique</a></div>
+      </div>
+      <div class="additional">
+        <h4>Additional Information</h4>
+        <div>FAQs</div>
+        <div>Privacy Policy</div>
+        <div>Terms & Conditions</div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="details.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>
